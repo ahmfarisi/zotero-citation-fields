@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Zotero Citation Fields: a Claude skill that turns plain-text numbered citations in Word manuscripts into Zotero fields"
+authors:
+  - family-names: Farisi
+    given-names: Ahmad
+    affiliation: "Universitas Multi Data Palembang"
+version: 1.0.0
+date-released: 2026-12-17
+license: MIT
+repository-code: "https://github.com/ahmfarisi/zotero-citation-fields"
+keywords:
+  - zotero
+  - citations
+  - docx
+  - claude
+  - skill
+  - mcp

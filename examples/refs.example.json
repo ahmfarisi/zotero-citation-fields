@@ -1,0 +1,148 @@
+{
+  "_comment": "Example only. Replace user_id and every key with your own Zotero library ID and item keys (zotero_get_item_metadata format=json shows both). For a group library use \"group_id\" instead of \"user_id\".",
+  "user_id": "0000000",
+  "refs": {
+    "1": {
+      "key": "AAAAAAAA",
+      "csl": {
+        "type": "article-journal",
+        "title": "Deep learning",
+        "container-title": "Nature",
+        "container-title-short": "Nature",
+        "author": [
+          {
+            "family": "LeCun",
+            "given": "Yann"
+          },
+          {
+            "family": "Bengio",
+            "given": "Yoshua"
+          },
+          {
+            "family": "Hinton",
+            "given": "Geoffrey"
+          }
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              2015
+            ]
+          ]
+        },
+        "volume": "521",
+        "issue": "7553",
+        "page": "436-444",
+        "DOI": "10.1038/nature14539"
+      }
+    },
+    "2": {
+      "key": "BBBBBBBB",
+      "csl": {
+        "type": "article-journal",
+        "title": "Good enough practices in scientific computing",
+        "container-title": "PLOS Computational Biology",
+        "container-title-short": "PLoS Comput Biol",
+        "author": [
+          {
+            "family": "Wilson",
+            "given": "Greg"
+          },
+          {
+            "family": "Bryan",
+            "given": "Jennifer"
+          },
+          {
+            "family": "Cranston",
+            "given": "Karen"
+          },
+          {
+            "family": "Kitzes",
+            "given": "Justin"
+          },
+          {
+            "family": "Nederbragt",
+            "given": "Lex"
+          },
+          {
+            "family": "Teal",
+            "given": "Tracy K."
+          }
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              2017
+            ]
+          ]
+        },
+        "volume": "13",
+        "issue": "6",
+        "page": "e1005510",
+        "DOI": "10.1371/journal.pcbi.1005510"
+      }
+    },
+    "3": {
+      "key": "CCCCCCCC",
+      "csl": {
+        "type": "article-journal",
+        "title": "Survey of hallucination in natural language generation",
+        "container-title": "ACM Computing Surveys",
+        "container-title-short": "ACM Comput Surv",
+        "author": [
+          {
+            "family": "Ji",
+            "given": "Ziwei"
+          },
+          {
+            "family": "Lee",
+            "given": "Nayeon"
+          },
+          {
+            "family": "Frieske",
+            "given": "Rita"
+          },
+          {
+            "family": "Yu",
+            "given": "Tiezheng"
+          },
+          {
+            "family": "Su",
+            "given": "Dan"
+          },
+          {
+            "family": "Xu",
+            "given": "Yan"
+          },
+          {
+            "family": "Ishii",
+            "given": "Etsuko"
+          },
+          {
+            "family": "Bang",
+            "given": "Ye Jin"
+          },
+          {
+            "family": "Madotto",
+            "given": "Andrea"
+          },
+          {
+            "family": "Fung",
+            "given": "Pascale"
+          }
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              2023
+            ]
+          ]
+        },
+        "volume": "55",
+        "issue": "12",
+        "number": "248",
+        "DOI": "10.1145/3571730"
+      }
+    }
+  }
+}
