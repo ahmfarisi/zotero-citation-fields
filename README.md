@@ -2,9 +2,16 @@
 
 **English** | [Bahasa Indonesia](README.id.md)
 
+[![Release](https://img.shields.io/github/v/release/ahmfarisi/zotero-citation-fields)](https://github.com/ahmfarisi/zotero-citation-fields/releases/latest)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Claude skill](https://img.shields.io/badge/Claude-skill-D97757)](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
+[![Zotero 7](https://img.shields.io/badge/Zotero-7-CC2936)](https://www.zotero.org)
+
 A Claude skill that connects the citations you typed by hand in a Word file to your Zotero library.
 
 Say your manuscript has citations like [1] and [2] that you typed yourself. After this skill runs, each one works as if you had inserted it with Zotero's Add/Edit Citation button. You click Refresh in Word, and Zotero formats your citations and reference list from then on.
+
+![Before: citation [1] typed as plain text. After: [1] is a Zotero field linked to your library.](docs/images/before-after.png)
 
 ## When it helps
 
@@ -43,7 +50,7 @@ It does not handle author-year citations such as (Smith, 2020), superscript numb
 
 **Claude app**
 
-1. Download [`dist/zotero-citation-fields.zip`](dist/zotero-citation-fields.zip).
+1. Download `zotero-citation-fields.zip` from the [latest release](https://github.com/ahmfarisi/zotero-citation-fields/releases/latest).
 2. In Claude, open **Customize > Skills**. Click **+**, then **+ Create skill > Upload a skill**, and pick the ZIP file.
 3. Turn on code execution if it is off. Anthropic explains how in [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
 

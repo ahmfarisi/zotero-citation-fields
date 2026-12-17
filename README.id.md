@@ -2,9 +2,16 @@
 
 [English](README.md) | **Bahasa Indonesia**
 
+[![Release](https://img.shields.io/github/v/release/ahmfarisi/zotero-citation-fields)](https://github.com/ahmfarisi/zotero-citation-fields/releases/latest)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Claude skill](https://img.shields.io/badge/Claude-skill-D97757)](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
+[![Zotero 7](https://img.shields.io/badge/Zotero-7-CC2936)](https://www.zotero.org)
+
 Skill Claude untuk menyambungkan sitasi yang Anda ketik manual di file Word ke library Zotero Anda.
 
 Misalnya naskah Anda berisi sitasi [1] dan [2] yang diketik sendiri. Setelah skill ini berjalan, setiap sitasi berfungsi seperti sitasi yang Anda sisipkan lewat tombol Add/Edit Citation di Zotero. Anda cukup klik Refresh di Word, lalu Zotero yang mengatur sitasi dan daftar pustaka Anda.
+
+![Sebelum: sitasi [1] berupa teks biasa. Sesudah: [1] menjadi field Zotero yang tersambung ke library Anda.](docs/images/before-after.id.png)
 
 ## Kapan berguna
 
@@ -43,7 +50,7 @@ Skill ini belum bisa menangani sitasi penulis-tahun seperti (Smith, 2020), nomor
 
 **Aplikasi Claude**
 
-1. Unduh [`dist/zotero-citation-fields.zip`](dist/zotero-citation-fields.zip).
+1. Unduh `zotero-citation-fields.zip` dari [rilis terbaru](https://github.com/ahmfarisi/zotero-citation-fields/releases/latest).
 2. Di Claude, buka **Customize > Skills**. Klik **+**, lalu **+ Create skill > Upload a skill**, dan pilih file ZIP tadi.
 3. Nyalakan eksekusi kode kalau belum menyala. Caranya ada di panduan Anthropic, [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
 
